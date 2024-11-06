@@ -1,10 +1,9 @@
-
+![image](https://github.com/user-attachments/assets/782f316a-ae76-4fd7-9ac5-a81b6e7a419c)
 ![Screenshot 2024-11-06 134125](https://github.com/user-attachments/assets/c8e97f25-f13d-42fd-a295-38e30e93b805)
-
 Version 1.1:- Design a semi-automatic bottle capping machine, which is able to do accurate and efficient capping process, it should be portable and userfriendly .
 ![Screenshot 2024-11-06 134254](https://github.com/user-attachments/assets/6cf5d494-de6d-4647-a55d-0b55c4d6269e)
                                                                                                                                                                                                                          Version1.2:- Design a semi-automatic bottle capping machine, which is able to do accurate and efficient capping process, it should be portable and user friendly. Design a lightweight, compact bottle-capping machine under a budget of INR 5000, with a capping speed of 2 bottles per minute, operating at 220V, and weighing less than 2kg kg. The machine should fit within 1.5 ft x 1.5 ft x 1.5 ft and handle 250 ml bottles.   
 ![Screenshot 2024-11-06 134325](https://github.com/user-attachments/assets/76241b56-aa20-48a4-bcf1-3bde3d625f76)
                                                                                                                                                                                                              
 Version1.3:- Design a semi-automatic bottle capping machine, which is able to do accurate and efficient capping process, it should be portable and user-friendly, lightweight, compact bottle-capping machine under a budget of INR 5000, with a capping speed of 2 bottles per minute, operating at 220V, and weighing less than 2 kg. The machine should fit within 1.5 ft x 1.5 ft x 1.5 ft and handle 250 ml bottles. Design a system to detect the liquid level in bottles and ensure proper capping, identifying any uncapped or improperly capped bottles for quality control, and indication for process completion
-![image](https://github.com/user-attachments/assets/782f316a-ae76-4fd7-9ac5-a81b6e7a419c)
+
