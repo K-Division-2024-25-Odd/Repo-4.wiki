@@ -1,13 +1,11 @@
 # Sprint 1: DC Motor and Conveyor Belt Setup
 
-## Final Results
-
 ### Load on DC Motor (Conveyor Belt)
 - **Force (F):** 4.9 N
 
 ### Torque
 - **Torque (T):** 0.147 Nm
-- **Adjusted Torque with Safety Factor (Tadj):** 0.22 Nm
+- **Adjusted Torque with Safety Factor :** 0.22 Nm
 
 ### Motor Specifications
 - **Required RPM for Conveyor Belt:** 60 RPM
